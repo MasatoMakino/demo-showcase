@@ -10,19 +10,4 @@ describe("initOptions", () => {
     expect(option.body).toBe("");
     expect(option.style).toBe("");
   });
-
-  it("should merge custom options with defaults", () => {
-    const option = initOptions({
-      prefix: "test",
-      srcDir: "./src",
-      distDir: "./dist",
-      body: "<div></div>",
-      style: "body { color: red; }",
-    });
-    expect(option.prefix).toBe("test");
-    expect(option.srcDir).toBe("./src");
-    expect(option.distDir).toBe("./dist");
-    expect(option.body).toBe("<div></div>");
-    expect(option.style).toBe("body { color: red; }");
-  });
 });

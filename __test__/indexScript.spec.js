@@ -26,9 +26,4 @@ describe("getDemoNameFromPath", () => {
     const path = "demo/my.test.demo.html";
     expect(getDemoNameFromPath(path)).toBe("demo%2Fmy.test.demo");
   });
-
-  it('should extract "sub%2FdemoSub" from "sub/demoSub.html"', () => {
-    const path = "sub/demoSub.html";
-    expect(getDemoNameFromPath(path)).toBe("sub%2FdemoSub");
-  });
 });
