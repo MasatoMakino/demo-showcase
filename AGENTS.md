@@ -23,10 +23,6 @@ devcontainer up --workspace-folder .
 devcontainer stop --workspace-folder .
 ```
 
-### Architecture
-
-- Security: an iptables firewall allows outbound traffic only to the npm registry. `.git`, `.devcontainer`, `.github`, `.claude`, `.vscode`, `CLAUDE.md`, and `AGENTS.md` are mounted read-only. `node_modules` is a named volume. See `.devcontainer/DESIGN.md`
-
 ## Development Commands
 
 **All commands must be run inside the DevContainer** using the `devcontainer exec` wrapper.
@@ -35,9 +31,9 @@ Each worktree has its own DevContainer. In a new worktree, run `devcontainer up 
 
 ### Build and Test
 
-- `devcontainer exec --workspace-folder . pnpm run build` - Build TypeScript to JavaScript (uses `tsc`)
+- `devcontainer exec --workspace-folder . pnpm run build` - Build TypeScript to JavaScript
 - `devcontainer exec --workspace-folder . pnpm run watch` - Watch TypeScript files and build continuously
-- `devcontainer exec --workspace-folder . pnpm test` - Run full test suite (vitest + build + testRun)
+- `devcontainer exec --workspace-folder . pnpm test` - Run full test suite
 - `devcontainer exec --workspace-folder . pnpm run test:watch` - Run tests in watch mode
 - `devcontainer exec --workspace-folder . pnpm run coverage` - Generate test coverage report
 
