@@ -15,7 +15,7 @@ Library developers need demo pages to verify and showcase behavior. This tool el
 
 ### 1. Convention Over Configuration
 
-- Demo files are discovered by filename prefix convention (`demo_*.{js,ts}`)
+- Demo files are discovered by filename prefix convention (`{prefix}*.{js,ts}`, default prefix `demo`). The prefix needs no `_` separator: `demo.ts` and `demoFoo.ts` match
 - Sensible defaults for all options (srcDir, distDir, prefix)
 - Zero-config TypeScript support (delegated to Vite/esbuild)
 - Works out-of-the-box with no configuration files required
