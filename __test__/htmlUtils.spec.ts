@@ -10,7 +10,7 @@ describe("escapeHtmlAttr", () => {
     expect(escapeHtmlAttr('"hello"')).toBe("&quot;hello&quot;");
   });
 
-  it("should escape both ampersands and quotes", () => {
+  it("should escape ampersands before quotes so that &quot; is not escaped twice", () => {
     expect(escapeHtmlAttr('a&"b"')).toBe("a&amp;&quot;b&quot;");
   });
 

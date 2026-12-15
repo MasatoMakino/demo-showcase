@@ -18,7 +18,7 @@ describe("DemoPlugin resolveId", () => {
     expect(result).toMatch(/template\/indexScript\.js$/);
   });
 
-  it("should resolve from html-proxy importer with query parameters", () => {
+  it("should resolve from the html-proxy importer that Vite uses for inline module scripts of index.html", () => {
     const result = resolveId("./indexScript.js", "/index.html?html-proxy&index=0.js");
     expect(result).toMatch(/template\/indexScript\.js$/);
   });
