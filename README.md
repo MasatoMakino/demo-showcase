@@ -48,7 +48,7 @@ Output goes to `./docs/demo/` by default. The output uses relative paths, so you
 
 ## How it works
 
-1. Scans `srcDir` for files matching `{prefix}_*.ts` or `{prefix}_*.js`
+1. Scans `srcDir` and its subdirectories for files matching `{prefix}*.ts` or `{prefix}*.js`. With the default prefix `demo`, `demo.ts`, `demo_foo.ts`, and `demoFoo.ts` all match
 2. Generates an HTML entry point for each demo file
 3. Builds with Vite (static) or serves via Vite dev server (dev mode)
 4. Produces an index page with sidebar navigation linking all demos
